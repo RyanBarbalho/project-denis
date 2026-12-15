@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Training outputs
+lightning_logs/
+wandb/
+outputs/
+runs/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.espdl
+*.tflite
+
+# Data (never commit audio or datasets)
+data/
+datasets/
+*.wav
+*.flac
+*.mp3
+*.npy
+*.h5
+*.hdf5
+
+# ESP-IDF
+firmware/**/build/
+firmware/**/managed_components/
+firmware/**/sdkconfig
+firmware/**/sdkconfig.old
+firmware/**/dependencies.lock
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
