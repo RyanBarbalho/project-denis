@@ -41,3 +41,6 @@ firmware/**/dependencies.lock
 .vscode/
 .idea/
 .DS_Store
+
+# Upstream repos cloned for reference (not vendored)
+external/
